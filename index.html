@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <!-- Metadati principali della pagina -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O.P.A.C. Campisi - Sostenibilità Aziendale</title>
+    <!-- Librerie esterne e foglio di stile -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Icona del sito e precaricamento dell'immagine iniziale -->
+    <link rel="icon" type="image/png" href="immagini/favicon.webp">
+    <link rel="preload" as="image" href="immagini/sfondo.webp">
+</head>
+<body>
+    <!--Intestazione con logo e menu di navigazione -->
+    <header role="banner">
+        <div class="header-container">
+            <!-- Inserimento del logo aziendale  -->
+            <img src="immagini/logocampisi.webp" alt="Logo O.P.A.C. Campisi" class="logo">
+            <!-- Menu principale -->
+            <nav role="navigation" aria-label="Menu principale">
+                <!-- Pulsante visualizzato sui dispositivi mobili -->
+                <button class="menu-toggle" onclick="toggleMenu()">&#9776</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#introduzione">LA VISIONE</a></li>
+                    <li><a href="#ambiente">SVILUPPO ECOLOGICO</a></li>
+                    <li><a href="#antispreco">ZERO SPRECHI</a></li>
+                    <li><a href="#sociale">CAPITALE UMANO</a></li>
+                    <li><a href="#innovazione">INNOVAZIONE</a></li>
+                    <li><a href="#download">CERTIFICAZIONI AZIENDALI</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!--Contenuto principale della pagina -->
+    <main role="main">
+
+        <!-- INTRODUZIONE/HERO SECTION -->
+        <section id="introduzione" class="hero-section">
+            <div class="hero-content">
+                <!--Titolo principale della pagina -->
+                <h1>OPAC CAMPISI</h1>
+                <!--Descrizione introduttiva dell'azienda e del riconoscimento ricevuto-->
+                <p>Siamo lieti di annunciare che Opac è stata riconosciuta tra le 100 aziende più virtuose per     il suo concreto impegno verso la sostenibilità.    
+                Il premio AGRIcoltura100, promosso da Reale Mutua Assicurazioni e Confagricoltura con il patrocinio del Ministero dell'Agricoltura e del Ministero dell'Ambiente,
+                nasce con l’obiettivo di valorizzare le imprese agricole che contribuiscono attivamente allo sviluppo sostenibile e di evidenziare il ruolo strategico dell’agricoltura nel percorso di crescita e rinnovamento del Paese.
+                </p>
+            </div>
+        </section>
+        <!-- VIDEO PRESENTAZIONE AZIENDA -->
+        <section id="storia-video" class="content-section">
+            <!-- Titolo sezione -->  
+            <h2 style="text-align: center; margin-bottom: 15px;">LA NOSTRA STORIA</h2>
+            <div class="video-container">
+                <!-- Video di presentazione aziendale -->
+                <video controls poster="immagini/sfondovideo.webp">
+                    <source src="./video/la_nostra_storia.mp4" type="video/mp4">
+                    <!-- Messaggio mostrato se il video non è supportato -->
+                    Il tuo browser non supporta il tag video.
+                </video>
+            </div>
+        </section>          
+        <!-- SEZIONE AMBIENTE: SVILUPPO ECOLOGICO -->
+        <section id="ambiente" class="content-section">
+            <h2>SVILUPPO ECOLOGICO</h2>
+            <div class="layout-split-ambiente">
+              <!-- Blocco testuale della sezione ambiente --> 
+                <article class="testo-ambiente">
+                    <!-- Sottotitolo con elemento decorativo -->
+                    <h3><span style="margin-right: 10px;">🌍</span>ESSERE SOSTENIBILI: È UNA MISSIONE QUOTIDIANA</h3>
+                    <!-- Descrizione delle pratiche aziendali sostenibili -->
+                    <p>La O.P.A.C. CAMPISI dispone di uno stabilimento di circa 10.000 metri quadrati all'avanguardia  e sostenibile, ricoperto completamente da un impianto fotovoltaico da 1 MW che contribuisce in modo significativo alla riduzione delle emissioni Scope 2 e all’aumento dell’autonomia energetica. Inoltre, in linea con il disciplinare IGP, la coltivazione avviene senza la somministrazione di sostanze chimiche e nel rispetto della densità di piantagione massima di 400 piante per ettaro per preservare l'equilibrio dell'ecosistema agricolo.
+                    </p>
+                </article>
+                <!-- Immagine decorativa gestita via CSS -->
+                <div class="foto-fotovoltaico" role="img" aria-label="Impianto fotovoltaico magazzino O.P.A.C."></div>
+            </div>
+        </section>
+
+        <!-- SEZIONE SENSIBILIZZAZIONE: Campagna anti-spreco desunta dai canali social -->
+        <section id="antispreco" class="content-section">
+        <h2>CAMPAGNA ANTISPRECO</h2>   
+            <div class="layout-split-antispreco">
+                <!-- Immagine della sezione (gestita via CSS) -->
+                <div class="img-antispreco"></div>
+                <!-- Contenuto informativo sulla sensibilizzazione alimentare -->
+                <article class="testo-antispreco">
+                    <h3><span style="margin-right: 10px;">🥬</span>Educazione Alimentare e Consumo Responsabile</h3>
+                    <p>L'impegno di O.P.A.C. Campisi si estende alla sensibilizzazione del consumatore finale...</p>
+                    <!-- Citazione da canale social aziendale -->
+                    <blockquote cite="https://www.facebook.com/opaccampisi">
+                        <p>"Quante volte in frigo troviamo una lattuga che ha perso freschezza..."</p>
+                    </blockquote>
+                    <p>Ecco alcune metodologie pratiche per il riutilizzo della materia prima:</p>
+                    <!-- Lista di buone pratiche -->
+                    <ul> 
+                        <li>Cottura rapida in padella per contorni veloci con aromi e limone.</li>
+                        <li>Integrazione in minestre, vellutate fatte in casa o frittate tradizionali.</li>
+                        <li>Frullatura insieme a frutta secca e olio per la creazione di pesti alternativi.</li>
+                        <li>Rigenerazione della consistenza tramite immersioni in acqua fredda e ghiaccio per pochi minuti.</li>
+                    </ul>
+                    <p><strong>La terra genera valore: il nostro compito è valorizzarlo senza sprechi.</strong></p>
+                </article>       
+            </div> 
+        </section>
+
+        <!-- SEZIONE SOCIALE: CAPITALE UMANO -->
+        <section id="sociale" class="content-section">
+          <h2>CAPITALE UMANO</h2>           
+            <div class="layout-split-sociale">
+               <!-- Contenuto testuale della sezione sociale -->           
+                <article class="testo-sociale">
+                    <h3><i class="fas fa-users" style="color: #4C6F42; margin-right: 10px;"></i>Responsabilità sociale e certificazioni etiche</h3>
+                    <p>La cultura del lavoro e il capitale umano sono i pilastri fondamentali di O.P.A.C. Campisi, fondata in memoria di Antonino Campisi. Guidata oggi dai figli Giuseppe e Dario insieme alla nuova generazione, l'azienda valorizza il territorio siracusano tutelando oltre 300 dipendenti, mossa dal principio che il vero valore dell’azienda sono gli operai che la costituiscono.</p>
+                    <p>Per O.P.A.C. Campisi la sostenibilità ha una forte componente umana. Lo dimostra l'adozione del modulo GRASP (GLOBALG.A.P.), uno strumento rigoroso che mette sotto la lente la gestione dei lavoratori. La certificazione attesta che l'equità qui è un dato di fatto: i salari sono chiari e regolari, i contratti collettivi vengono rispettati senza eccezioni, l'attività sindacale è tutelata e il lavoro minorile è bandito in modo assoluto da ogni fase della filiera.</p>
+                </article>
+
+                <!-- Carosello immagini  -->
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <img src="immagini/origini.webp" alt="Origini familiari">
+                        <div class="carousel-caption">La nostra storia e le radici familiari</div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="immagini/operaineicampi.webp" alt="il lavoro nei campi">
+                        <div class="carousel-caption">Il lavoro etico nei campi di Siracusa</div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="immagini/operaimagazzino.webp" alt="I lavoratori in stabilimento">
+                        <div class="carousel-caption">La sicurezza e la tutela in stabilimento</div>
+                    </div>
+            
+                    <!-- Pulsanti di controllo del carosello  -->
+                    <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                    <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEZIONE INNOVAZIONE E GOVERNANCE -->
+        <section id="innovazione" class="content-section">
+            <h2>GOVERNANCE E INNOVAZIONE</h2>
+            <!-- Blocco testuale principale -->
+            <article class="testo-innovazione">
+                <h3><span style="margin-right: 10px;">🌱</span>Tecniche di nuova generazione</h3>
+                <p> L’eccellenza di OPAC Campisi nasce fin dalle prime fasi dello sviluppo vegetativo. Nei nostri vivai adottiamo moderne tecniche di innesto, impiegando una speciale pellicola tecnologica di ultima generazione. 
+                Questo innovativo film favorisce una corretta traspirazione della pianta, creando le condizioni ideali per un attecchimento rapido, sicuro e uniforme. Grazie a questo processo all'avanguardia, le giovani piante crescono più sane e vigorose, riducendo la necessità di interventi correttivi, garantendo la realizzazione di impianti produttivi, resilienti e capaci di offrire frutti di elevata qualità.
+                </p>
+                <!-- Emoji decorativa con margine destro per distanziarla dal testo -->
+                <h3><span style="margin-right: 10px;">🍋</span>Filiera corta</h3>
+                <p> OPAC Campisi rappresenta l'unica azienda nel settore agrumicolo italiano capace di chiudere  il cerchio della sostenibilità. Il processo prende avvio nei vivai aziendali, dove vengono       selezionati e coltivati i portainnesti, prosegue negli agrumeti della provincia di Siracusa e si completa con le attività di trasformazione, lavorazione e confezionamento - garantiamo un controllo totale, una riduzione delle emissioni da trasporto e la massima valorizzazione di ogni singola risorsa.
+                </p>
+                <h3><span style="margin-right: 10px;">🧪</span>Controllo di qualità</h3>
+                <p>Fondata nel 2016, la divisione Campisi Citrus rappresenta il punto d’incontro tra competenze industriali e innovazioni tecnologiche. Al centro delle attività opera un laboratorio interno dedicato al controllo qualitativo delle produzioni, dove vengono eseguite verifiche approfondite sui succhi e sugli oli essenziali ricavati dagli agrumi. Questa attività di trasformazione avanzata permette di valorizzare l'intera produzione azzerando gli sprechi, trasformando ogni componente del frutto in una risorsa d'eccellenza.
+                </p>
+            </article>
+
+            <!-- Carosello immagini innovazione -->  
+            <div class="carousel-container-innovazione">
+                <div class="carousel-slide-innovazione active">
+                   <img src="immagini/laboratorio_in_house.webp" alt="analisi">
+                   <div class="carousel-caption-innovazione">Trasparenza scientifica</div>
+                </div>
+                <div class="carousel-slide-innovazione">
+                   <img src="immagini/filiera_corta.webp" alt="Unicità di filiera">
+                   <div class="carousel-caption-innovazione">La Filiera Chiusa ed Integrata</div>
+                </div>
+                <div class="carousel-slide-innovazione">
+                   <img src="immagini/innesti.webp" alt="Innesto">
+                   <div class="carousel-caption-innovazione">Moderne tecniche di innesto</div>
+                </div>
+            
+                <!-- Freccette manuali per cambiare foto -->
+                <button class="carousel-btn-innovazione prev" onclick="changeSlideInnovazione(-1)">&#10094;</button>
+                <button class="carousel-btn-innovazione next" onclick="changeSlideInnovazione(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <section id="risultati-esg" class="esg-section">
+            <h2>RISULTATI ESG IN NUMERI</h2>
+            
+            <div class="esg-card-large"> 
+                <div class="esg-image-box">
+                    <img src="immagini/esgnumeri.webp" alt="Sostenibilità globale" class="esg-banner">
+                </div>
+                <div class="esg-item">
+                    <i class="fas fa-solar-panel"></i>
+                    <h3>67,8%</h3>
+                    <p>Autonomia energetica</p>
+                </div>
+
+                <div class="esg-item">
+                    <i class="fas fa-droplet"></i>
+                    <h3>32%</h3>
+                    <p>Acqua riutilizzata</p>
+                </div>
+
+                <div class="esg-item">
+                    <i class="fas fa-seedling"></i>
+                    <h3>27</h3>
+                    <p>Referenze biologiche</p>
+                </div>
+
+                <div class="esg-item">
+                    <i class="fas fa-users"></i>
+                    <h3>109</h3>
+                    <p>Addetti</p>
+                </div>
+
+                <div class="esg-item">
+                    <i class="fas fa-recycle"></i>
+                    <h3>1.304,6 tCO₂e</h3>
+                    <p>Impronta carbonica</p>
+                </div>
+
+                <div class="esg-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>18,5 M€</h3>
+                    <p>Valore economico generato</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEZIONE DOWNLOAD/CERTIFICAZIONI -->
+        <section id="download" class="download-section">
+            <!-- Sezione dedicata al prelievo della documentazione ufficiale e delle certificazioni aziendali -->
+            <h2>LE CERTIFICAZIONI</h2>
+            <p><strong>Non solo parole, scarica la documentazione per attestare la nostra trasparenza.</strong></p>
+
+            <!-- Area download certificazioni -->
+            <div class="download-certificazioni">
+
+                <!-- Card 1: Bilancio di Sostenibilità -->
+                <article class="download-card">
+                    <h3>Bilancio di Sostenibilità 2025</h3>
+                    <p>Report ESG che descrive risultati ambientali, sociali e di governance dell’azienda.</p>
+                    <!-- Collegamento ipertestuale con attributo 'download' per forzare lo scaricamento del file PDF -->
+                    <a href="certificazioni pdf/Bilancio_Sostenibilita_Completo_OPAC_Campisi_2025.pdf" download class="btn-download" aria-label="Scarica Bilancio di sostenibilità 2025">Scarica Report</a>
+                </article>
+
+                <!-- Card 2: Disciplinare IGP -->
+                <article class="download-card">
+                    <h3>Limone di Siracusa IGP</h3>
+                    <p>Disciplinare ufficiale che definisce origine, caratteristiche e requisiti del Limone di Siracusa IGP.</p>
+                    <!-- Collegamento ipertestuale con attributo 'download' per forzare lo scaricamento del file PDF -->
+                    <a href="certificazioni pdf/disciplinare limone di siracusa.pdf" download class="btn-download" aria-label="Scarica il Disciplinare IGP">Scarica Disciplinare</a>
+                </article>
+
+                <!-- Card 3: GLOBALG.A.P. / GRASP -->
+                <article class="download-card">
+                    <h3>GLOBALG.A.P. e GRASP</h3>
+                    <p>Certificazioni che attestano buone pratiche agricole, tracciabilità e responsabilità sociale verso i lavoratori.</p>
+                    <!-- Attributo 'aria-label' integrato per garantire la piena accessibilità agli screen reader durante la lettura dei link -->
+                    <a href="certificazioni pdf/GLOBALGAP_GRASP_OPAC.pdf" download class="btn-download" aria-label="Scarica il report GlobalGAP">Scarica GLOBALG.A.P.</a>
+                </article>
+
+                <!-- Card 4: Biologico  -->
+                <article class="download-card">
+                    <h3>Certificazione Biologica</h3>
+                    <p>Documento che attesta la conformità alla normativa europea per la produzione biologica.</p>
+                    <a href="certificazioni pdf/certificazione biologica.pdf" download class="btn-download" aria-label="Scarica il certificato biologico">Scarica BIO</a>
+                </article>
+
+                <!-- Card 5: Sicurezza alimentare  -->
+                <article class="download-card">
+                    <h3>BRCGS Food Safety</h3>
+                    <p>Certificazione internazionale per la sicurezza alimentare nei processi di lavorazione e   confezionamento.</p>
+                    <a href="certificazioni pdf/CERTIFICATO OPAC - BRCGS 2025.pdf" download class="btn-download">Scarica BRCGS</a>
+                </article>
+
+                <!-- Card 6: Qualità alimentare   -->
+                <article class="download-card">
+                    <h3>IFS Food</h3>
+                    <p>Standard riconosciuto dalla GDO europea per qualità, sicurezza alimentare e controllo dei processi.</p>
+                    <a href="certificazioni pdf/CERTIFICATO OPAC - IFS 2025.pdf" download class="btn-download">Scarica IFS</a>
+                </article>
+
+                <!-- LOGHI CERTIFICAZIONI -->
+                <div class="loghi-certificazioni">
+                    <img src="immagini/loghi certificazioni/logo igp sr.webp" alt="LIMONE IGP SIRACUSA">
+                    <img src="immagini/loghi certificazioni/logo ifsfood.webp" alt="IFS Food">
+                    <img src="immagini/loghi certificazioni/bio.webp" alt="Bioagricert">
+                    <img src="immagini/loghi certificazioni/logo brcgs .webp" alt="BRCGS">
+                    <img src="immagini/loghi certificazioni/logo globalgap.webp" alt="GLOBALG.A.P.">
+                    <img src="immagini/loghi certificazioni/logo grasp.webp" alt="GRASP">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <p>© 2026 O.P.A.C. Campisi. Tutti i diritti riservati.</p>
+        <p>Project Work sviluppato dallo studente [INTURRI SALVATORE] - Matricola: [0312301669]</p>
+        <p>Informatica per le Aziende Digitali (L-31) - Università Telematica Pegaso</p>
+    </footer>
+    <!-- Collegamento al file JavaScript esterno -->
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>

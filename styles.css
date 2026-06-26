@@ -1,0 +1,962 @@
+/* ==========================================================================
+    VARIABILI GLOBALI E RESET
+   Palette ispirata al settore agrumicolo
+   ========================================================================== */
+:root {
+    --colore-primario: #2c5e3b;   
+    --colore-secondario: #f4d03f; 
+    --colore-sfondo: #f9f9f6;     
+    --colore-testo: #222222;     
+    --colore-card: #ffffff;       
+    --spaziatura-standard: 20px;
+}
+
+/* Reset base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--colore-sfondo);
+    color: var(--colore-testo);
+    line-height: 1.6;
+    overflow-x: hidden; /* Impedisce lo scorrimento orizzontale della pagina */
+}
+
+/* ==========================================================================
+   STRUTTURA GENERALE PAGINA
+   ========================================================================== */
+.content-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 var(--spaziatura-standard);
+}
+
+
+.content-section h2 {
+    color: var(--colore-primario);
+    border-bottom: 3px solid var(--colore-secondario);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Card generiche */
+.card-info {
+    background-color: var(--colore-card);
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid var(--colore-primario); 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   HEADER E NAVIGAZIONE 
+   ========================================================================== */
+header {
+    background-color: var(--colore-card);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky; 
+    top: 0;
+    z-index: 1000; 
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px var(--spaziatura-standard);
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between;
+    align-items: center;    
+    gap: 20px; 
+}
+
+
+.logo {
+    height: 100px;
+    width: auto;
+    position: relative;       
+    margin-top: -15px;        
+    margin-bottom: -15px;     
+    z-index: 1010;            
+}
+
+/* menu mobile */
+.menu-toggle {
+    display: none;       
+    background: none;
+    border: none;
+    color: var(--colore-primario);
+    font-size: 28px;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* Navigazione */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px; 
+    justify-content: center;   
+    flex-wrap: wrap;           
+    padding: 0;                
+    margin: 3px 0;             
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--colore-primario);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    color: var(--colore-secondario);
+    outline: none;
+}
+
+/* ==========================================================================
+   INTRODUZIONE/HERO SECTION
+   ========================================================================== */
+
+.hero-section, 
+.content-section, 
+section {
+    scroll-margin-top: 120px; /* Evita la sovrapposizione dell'header alle sezioni */
+}
+
+.hero-section {
+    /* Sovrapposizione di un gradiente scuro per garantire la leggibilità del testo bianco sopra l'immagine */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('immagini/sfondo.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 80px var(--spaziatura-standard); 
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+     color: var(--colore-secondario);
+}
+
+/* ==========================================================================
+   STILE PER IL VIDEO DI PRESENTAZIONE
+   ========================================================================== */
+#storia-video {
+    background-color: #f9f9f6; 
+    padding: 40px 20px;
+}
+
+.video-container {
+    max-width: 850px;          
+    margin: 0 auto;            
+    border-radius: 12px;       
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06); 
+    overflow: hidden;          
+    background-color: #000000; 
+}
+
+.video-container video {
+    display: block;
+    width: 100%;               /* Si adatta al 100% su qualsiasi schermo */
+    height: auto;              /* Mantiene le proporzioni originali del video */
+}
+
+/* ==========================================================================
+   SEZIONE AMBIENTE (Impianto fotovoltaico)
+   ========================================================================== */
+.layout-split-ambiente {
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: nowrap;   
+    margin-top: 20px;
+    background-color: #ffffff;   
+    border-radius: 12px;         
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06); 
+    overflow: hidden;            
+    align-items: stretch;    
+}
+
+.testo-ambiente {
+    flex: 1;                 
+    padding: 30px;           
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+    text-align: justify; 
+    background: #F4F6F4 url('immagini/sfondo_trasparente.webp') no-repeat center center ;
+    background-size: contain  ; 
+}
+
+.foto-fotovoltaico {
+    flex: 0 0 50%;               
+    max-width: 50%;              
+    min-height: 380px;
+    background-image: url('immagini/impiantocampisiopac.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #2c5e3b;
+    box-sizing: border-box;
+}   
+.testo-ambiente h2, 
+.testo-ambiente h3 {
+    margin-bottom: 20px; 
+}
+
+.testo-ambiente p {
+    text-align: justify; 
+}
+
+/* ==========================================================================
+   SEZIONE SENSIBILIZZAZIONE 
+   ========================================================================== */
+.layout-split-antispreco {
+    display: flex;
+    flex-direction: row; 
+    margin-top: 20px;
+    background-color: #F1F6F2;
+    border-radius: 12px;         
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06); 
+    overflow: hidden;            
+    align-items: stretch; 
+    gap: 30px;
+    
+}
+.img-antispreco {
+    display: block;
+    flex: 0 0 38%;               
+    max-width: 50% ;            
+    min-height: 550px;
+    background-image: url('immagini/antispreco .webp');
+    background-size: cover;
+    background-position: center ;
+    background-repeat: no-repeat;   
+    border-radius: 0 ;
+    box-shadow: none;
+    
+}   
+/* La colonna del testo (Bloccata a destra) */
+.testo-antispreco {
+    flex: 1; 
+    width: 50%;                
+    padding: 30px;           
+    box-shadow: none;
+    border-radius: 0 ;
+    border-left: none;
+    border-right: none;
+    justify-content: center;
+    text-align: justify ;
+    background: #F4F6F4 url('immagini/sfondo_trasparente.webp') no-repeat center center ;
+    background-size: contain  ;
+    
+}
+/* Sistemazione liste puntate */
+.testo-antispreco ul {
+    padding-left: 30px;
+    margin-left: 20px;
+}
+.testo-antispreco ul li {
+    margin-bottom: 8px;
+    color: #333333;
+}
+
+/* ==========================================================================
+   SEZIONI  CAPITALE UMANO
+   ========================================================================== */
+
+/*   STILE CAROSELLO 50% / 50%*/
+/* Contenitore Carosello con posizionamento relativo per ancoraggio controlli assoluti */
+
+.carousel-container {
+    flex: 0 0 50%;
+    width: 50%;
+    position: relative;
+    min-height: 480px;
+    overflow: hidden;
+    background-color: #000;
+}
+/* 1. Attiva il Flexbox sul contenitore principale per affiancare i due blocchi */
+.layout-split-sociale {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch; 
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+/* 2. Configura la colonna sinistra del testo (50%) */
+.testo-sociale {
+    flex: 0 0 50%;
+    width: 50%;
+    padding: 40px; 
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    justify-content: flex-start; /* Posiziona il testo nella parte superiore della colonna */
+    background-color: #FFFDF0;
+    background: #F4F6F4 url('immagini/sfondo_trasparente.webp') no-repeat center center ;
+    background-size: contain  ; 
+}
+
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center top;
+}
+
+/* Didascalie sopra le foto */
+.carousel-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.6); 
+    color: #fff;
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+    z-index: 3;
+}
+
+/* Bottoni Avanti/Indietro */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.7);
+    color: #333;
+    border: none;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 50%;
+    z-index: 10;
+    transition: background 0.3s ease;
+}
+
+.carousel-btn:hover {
+    background: rgba(255, 255, 255, 1);
+}
+
+.carousel-btn.prev { left: 15px; }
+.carousel-btn.next { right: 15px; }
+
+/* ==========================================================================
+   SEZIONI GOVERNANCE/INNOVAZIONE
+   ========================================================================== */
+
+#innovazione .testo-innovazione h3 {
+    margin-top: 30px;      
+    margin-bottom: 10px;    
+    color: #222222;        
+    font-size: 1.2rem;     
+}
+
+
+#innovazione .testo-innovazione h3:first-of-type {
+    margin-top: 0;
+}
+
+
+#innovazione .testo-innovazione p {
+    margin-bottom: 15px;
+}
+.testo-innovazione{
+   background: #F4F6F4 url('immagini/sfondo_trasparente.webp') no-repeat center center ;
+   background-size: contain  ; 
+}    
+/* --- CONTENITORE PRINCIPALE DEL CAROSELLO --- */
+.carousel-container-innovazione {
+    width: 80%;
+    flex: 0 0 50%;
+    position: relative;
+    min-height: 400px;
+    overflow: hidden;
+    background-color: #000000;
+    margin-left: 100px;
+}
+
+/* --- REGOLE PER LE SINGOLE SLIDE --- */
+.carousel-slide-innovazione {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 1s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    pointer-events: none;
+    background-color: #fcfbfb;
+}
+/* Slide attiva visibile */
+.carousel-slide-innovazione.active {
+    opacity: 1;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Transizione combinata di scala e opacità per un effetto visivo premium cinematografico */
+.carousel-slide-innovazione img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transform: scale(1.05);
+    transition: transform 1.2s ease, opacity 1s ease;
+    
+}
+.carousel-slide-innovazione.active img {
+    transform: scale(1);
+}
+
+/* --- CAPTION/TESTO SOPRA LE FOTO --- */
+.carousel-caption-innovazione {
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 5;
+    text-align: center;
+}
+
+/* --- BOTTONI AVANTI / INDIETRO (FRECCE) --- */
+.carousel-btn-innovazione {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255,255,255,.25);
+    color: rgba(0, 0, 0, 0.7);
+    cursor: pointer;
+    font-size: 20px;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0,0,0,.4);
+    transition: background .3s, transform .2s;
+}
+.carousel-btn-innovazione:hover {
+    background: rgba(255, 255, 255, 1) ;
+    transform: translateY(-50%) scale(1.1); /* Ingrandisce leggermente il pulsante al passaggio del mouse*/
+}
+
+/* Posizionamento freccia sinistra */
+.carousel-btn-innovazione.prev {
+    left: 20px ;
+}
+
+/* Posizionamento freccia destra */
+.carousel-btn-innovazione.next {
+    right: 20px ;
+}
+
+/* ==========================================================================
+   SEZIONE NUMERI ESG
+   ========================================================================== */
+.esg-section {
+    padding: 80px 8%;
+    background-color: #f6f8f3;
+    text-align: center;
+}
+
+.esg-section h2 {
+    color: #4C6F42;
+    font-size: 2rem;
+    margin-bottom: 45px;
+}
+
+.esg-card-large {
+    background-color: #ffffff;
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 80px;
+    align-items: center;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    gap: 35px 60px;
+}
+
+
+.esg-image-box {
+    grid-column: 1 / -1;
+    text-align: center;
+    width: 100%;
+}
+
+.esg-image-box img {
+    width:100%;
+    height: auto;
+    object-fit:cover;
+    border-radius:15px;
+    display:block;
+}
+.esg-item {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.esg-item:hover {
+    transform: translateY(-6px);
+}
+
+.esg-item i,
+.esg-item span {
+    font-size: 2.4rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.esg-item i {
+    color: #4C6F42;
+}
+
+.esg-item h3 {
+    color: #4C6F42;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.esg-item p {
+    color: #333;
+    font-size: 1rem;
+}
+
+/* ==========================================================================
+   SEZIONE DOWNLOAD 
+   ========================================================================== */
+.download-section {
+    background-color: #f0f4f1;
+    padding: 60px var(--spaziatura-standard);
+}
+.download-section p {
+    text-align: center;
+}
+
+.download-section h2 {
+    text-align: center;
+    color: var(--colore-primario);
+    margin-bottom: 30px;
+}
+
+
+.download-certificazioni {
+    max-width: 1200px;
+    margin: 30px auto 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+
+.download-card {
+    background-color: var(--colore-card);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.download-card h3 {
+    color: var(--colore-primario);
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.download-card p {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Occupa lo spazio disponibile nel contenitore */
+}
+
+/* Bottone */
+.btn-download {
+    display: block;
+    text-align: center;
+    background-color: var(--colore-primario);
+    color: white;
+    text-decoration: none;
+    padding: 12px var(--spaziatura-standard);
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-download:hover, .btn-download:focus {
+    background-color: #1e3f28;
+    color: var(--colore-secondario);
+}
+
+.loghi-certificazioni {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    max-width: 1200px; 
+    margin: 50px auto 0 auto;
+    padding: 0;
+      
+}
+
+.loghi-certificazioni img {
+    height: 120px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.loghi-certificazioni img:hover {
+    transform: scale(1.1);
+}
+
+/* ==========================================================================
+   FOOTER (Note di chiusura)
+   ========================================================================== */
+footer {
+    background-color: #333333;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 30px var(--spaziatura-standard);
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+/* ==========================================================================
+   RESPONSIVE FINALE PER SMARTPHONE 
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    
+/* --------------------------------------------------------------------------
+       NAVBAR + HAMBURGER MENU
+-------------------------------------------------------------------------- */
+
+      
+    body header {
+        height: auto;
+        min-height: 0;
+        padding: 10px 0;
+    }
+
+    body header .header-container {
+        display: flex;
+        flex-direction: row;         
+        justify-content: space-between; 
+        align-items: center;
+        padding: 0 20px;             
+        height: auto;
+        
+    }
+
+    body header nav {
+        height: auto;
+        min-height: 0;
+        padding: 0;
+        margin: 0;
+    }
+
+    header .logo {
+        max-height: 60px;            
+        width: auto;
+        margin: 0;                   
+    }
+
+    .menu-toggle {
+        display: block;             
+        padding: 5px;
+        margin: 0;                   
+        font-size: 26px;             
+        height: auto;
+    }
+
+     /* MENU A TENDINA */
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;                
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        padding: 0;
+        gap: 0;
+        z-index: 2500;
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
+
+    nav ul li {
+        text-align: center;
+        margin: 0;
+        width: 100%;
+    }
+    
+    nav ul li a {
+        display: block;
+        padding: 15px 0;
+        border-bottom: 1px solid #f4f4f4;
+    }
+
+    /* Quando clicchi sul tasto ☰, JS aggiunge la classe .active e la tendina scende */
+    nav ul.active {
+        max-height: 500px;
+        opacity: 1;
+        padding: 10px 0;
+    }
+    /* --------------------------------------------------------------------------
+       LAYOUT GENERALE
+       -------------------------------------------------------------------------- */
+    .content-section {
+        margin: 25px auto;
+        padding: 0 20px; 
+    }
+
+    h2 {
+        font-size: 22px; 
+    }
+
+    h3 {
+        display: block;
+        text-align: left;
+        font-size: 1.2rem;
+    }
+
+    /* --------------------------------------------------------------------------
+       SEZIONE: SVILUPPO ECOLOGICO (Ambiente)
+       -------------------------------------------------------------------------- */
+    .layout-split-ambiente {
+        flex-direction: column; 
+    }
+
+    
+    .testo-ambiente {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+        padding: 20px 0; 
+    }
+
+    .foto-fotovoltaico {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+        height: 230px; 
+        min-height: 230px;
+        border-radius: 8px;
+    }
+
+    /* --------------------------------------------------------------------------
+       SEZIONE: CAMPAGNA ANTISPRECO 
+       -------------------------------------------------------------------------- */
+    .layout-split-antispreco {
+        flex-direction: column-reverse; 
+    }
+
+    .img-antispreco {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+        height: 315px;
+        min-height: 315px;
+        /* Adatta l'immagine di sfondo senza tagliarla, mantenendo inalterate le proporzioni grafiche */
+        background-size: contain;
+        background-position: center;
+        border-radius: 8px;
+    }
+
+    .testo-antispreco {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+        padding: 20px 0;
+    }
+
+    /* --------------------------------------------------------------------------
+       SEZIONE: CAPITALE UMANO & GOVERNANCE (Caroselli e split)
+       -------------------------------------------------------------------------- */
+    .layout-split-sociale, 
+    .layout-split-innovazione {
+        flex-direction: column; 
+    }
+
+    .testo-sociale, 
+    .testo-innovazione,
+    .carousel-container, 
+    .carousel-container-innovazione {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+        padding: 10px 0;
+        margin-left: 0;
+    }
+
+    /* Adatta l'altezza delle immagini dei caroselli sui display piccoli */
+    .carousel-container img, 
+    .carousel-container-innovazione img {
+        height: auto;
+        object-fit: cover;
+    }
+    
+
+    /* --------------------------------------------------------------------------
+       SEZIONE: LE CERTIFICAZIONI (Card Download)
+       -------------------------------------------------------------------------- */
+    
+    .download-certificazioni {
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    }
+
+    .download-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    
+    .loghi-certificazioni {
+       display: grid;
+       grid-template-columns: repeat(2, 1fr); 
+       gap: 30px 15px;
+       justify-items: center;
+       align-items: center;
+       width: 100%;
+       max-width: 100%;
+       margin: 0 auto; 
+       padding: 30px 20px;
+       box-sizing: border-box;
+       flex-direction: column;
+    }
+
+}
+
+/* IMPOSTAZIONI CONTENUTO PER TABLET */
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .content-section, .hero-section, .video-container  {
+        padding-left: 35px;
+        padding-right: 70px;
+    }
+    
+}
+
+
+/*LOGHI PER TABLET*/
+@media (min-width: 601px) and (max-width: 1024px) {
+    
+    .loghi-certificazioni {
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        grid-column: 1 / -1;
+        gap:30px;
+        justify-items:center;
+        align-items:center;
+        
+    }
+
+}
+
+
+/* --------------------------------------------------------------------------
+       F. SEZIONE: NUMERI ESG
+ -------------------------------------------------------------------------- */
+    
+@media (max-width: 900px) {
+    .esg-card-large {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .esg-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .esg-card-large {
+       grid-template-columns: repeat(3, 1fr);
+       gap: 20px 10px;
+       padding: 30px 15px;
+    }
+
+    .esg-item {
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       text-align: center;
+    
+    }  
+    .esg-item h3 {
+       line-height: 1.1;
+       font-size: 1.45rem;
+    }
+
+    .esg-image-box img {
+       width: 100%;
+       height: auto;
+    }
+}
+
+        
