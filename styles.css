@@ -915,6 +915,28 @@ footer p {
 
 }
 
+/* REGOLE SPECIFICHE SOLO PER MOBILE MOLTO PICCOLI (iPhone SE, Galaxy S piccoli, ecc.) */
+@media (max-width: 380px) {
+
+  /* Passa a 1 sola colonna: 2 colonne in 320px sono troppo strette */
+  .loghi-certificazioni {
+    grid-template-columns: 1fr;
+    padding-left: 10px;
+    padding-right: 10px;
+    gap: 15px;
+  }
+
+  .download-card {
+    padding-left: 10px;
+    padding-right: 10px;
+    width: 100%;
+  }
+
+  .loghi-certificazioni img {
+    max-width: 100%;
+    height: auto;
+  }
+}
 
 /* --------------------------------------------------------------------------
        F. SEZIONE: NUMERI ESG
